@@ -5,6 +5,8 @@ available to the public. If you have any problem or suggestion on the design ple
 Please see MIT LICENCE for further information.
 
 The STL file, is part of the design of Ian Roxborough available on Thingiverse https://www.thingiverse.com/thing:4583051
+All the Maximoop Family (v1, v2, v3, v2.4m) on Printables https://www.printables.com/model/1305302-maximoop-autonomous-sailing-open-water-platform.
+Remixed for 3d printers + Mold on Printables on https://www.printables.com/model/1989522-maximoop-v3-autonomous-sailing-open-water-platform
 
 The whole MaxiMOOP hull family is published on Printables, as print-ready STL files and editable STEP files: [MaxiMOOP Autonomous Sailing Open Water Platform](https://www.printables.com/model/1305302-maximoop-autonomous-sailing-open-water-platform) [4].
 
